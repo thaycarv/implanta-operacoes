@@ -9,7 +9,7 @@ O projeto organiza a transição entre o diagnóstico territorial e a autonomia 
 
 ---
 
-## Acesso Rápido & Demonstração Online
+## Acesso Rápido
 
 Acesse o cockpit interativo diretamente pelo navegador:
 * **Link Direto:** [https://thaycarv.github.io/implanta-operacoes/](https://thaycarv.github.io/implanta-operacoes/)
