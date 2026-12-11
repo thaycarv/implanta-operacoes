@@ -49,7 +49,7 @@ O ciclo de maturação é governado por 4 portões objetivos de liberação (cad
 
 ## Stack Técnica
 
-* **Frontend:** React 18, TypeScript, Vite
+* **Frontend:** React 19, TypeScript, Vite
 * **Ícones & UI:** Lucide React (ícones vetoriais SVG sem emojis avulsos), tipografia editorial sóbria e layout em grid responsivo
 * **Testes & Qualidade:** Vitest com cobertura de invariantes e validação de regras de negócio
 
