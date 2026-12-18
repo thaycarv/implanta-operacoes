@@ -9,7 +9,7 @@ export const Header: React.FC = () => {
           <Layers className="brand-icon" aria-hidden="true" />
         </div>
         <div>
-          <b>Implanta</b>
+          <b>RadarSocial · Implanta Operações</b>
           <small>Gestão de Implantação em Empreendedorismo Social</small>
         </div>
       </div>

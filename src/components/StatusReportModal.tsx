@@ -20,7 +20,7 @@ export const StatusReportModal: React.FC<StatusReportModalProps> = ({
 
   const currentPhaseInfo = PHASES.find((p) => p.id === initiative.currentPhase);
 
-  const reportText = `*Status Report Executivo: Implanta (Empreendedorismo Social)*
+  const reportText = `*Status Report Executivo: RadarSocial · Implanta Operações*
 Iniciativa: ${initiative.name}
 Segmento: ${initiative.segment}
 Território: ${initiative.community}
