@@ -1,9 +1,9 @@
-# Implanta: Gestão de Implantação em Empreendedorismo Social
+# RadarSocial · Implanta Operações: Gestão de Implantação em Empreendedorismo Social
 
 > **Aplicação Online:** [https://thaycarv.github.io/implanta-operacoes/](https://thaycarv.github.io/implanta-operacoes/)  
 > **Autora & Coordenação:** Thayâne Carvalho (Engenharia de Produção & Nutrição)
 
-O **Implanta** é um cockpit executivo desenvolvido para acompanhar a jornada completa de estruturação, prontidão operacional e autossustentabilidade de **iniciativas de empreendedorismo social e negócios de impacto comunitário**.
+O **RadarSocial · Implanta Operações** é um painel executivo desenvolvido para acompanhar a jornada completa de estruturação, prontidão operacional e autossustentabilidade de **iniciativas de empreendedorismo social e negócios de impacto comunitário**.
 
 O projeto organiza a transição entre o diagnóstico territorial e a autonomia dos grupos produtivos, garantindo que capacitações técnicas, conformidade sanitária e regulatória, precificação de custos e canais comerciais gerem impacto socioeconômico sustentável.
 
@@ -13,11 +13,11 @@ O projeto organiza a transição entre o diagnóstico territorial e a autonomia 
 
 Acesse o cockpit interativo diretamente pelo navegador:
 * **Link Direto:** [https://thaycarv.github.io/implanta-operacoes/](https://thaycarv.github.io/implanta-operacoes/)
-* **Navegação:** selecione qualquer uma das quatro iniciativas comunitárias na barra lateral para carregar sua esteira de fases, matriz de prontidão operacional (Readiness Gates) e diagnóstico de bloqueios em tempo real.
+* **Navegação:** selecione qualquer uma das quatro iniciativas comunitárias na barra lateral para carregar sua esteira de fases, matriz de prontidão operacional e diagnóstico de bloqueios em tempo real.
 
 ---
 
-## O Pipeline Estruturado nos 4 Portões de Prontidão (Readiness Gates)
+## O Pipeline Estruturado nos 4 Portões de Prontidão
 
 O ciclo de maturação é governado por 4 portões objetivos de liberação (cada portão equivale a exatamente 25% de progresso):
 
